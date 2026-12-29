@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Year · 2022 — 2027</title>
+    <meta name="description" content="Happy New Year, with love — 2022 to 2027." />
+    <meta property="og:title" content="New Year · 2022 — 2027" />
+    <meta property="og:description" content="Happy New Year, with love — 2022 to 2027." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="locked">
+    <canvas id="snowCanvas" aria-hidden="true"></canvas>
+    <canvas id="burstCanvas" aria-hidden="true"></canvas>
+
+    <!-- =========================================================
+         LOCK SCREEN (Faithful minimal luxury aesthetic)
+    ========================================================== -->
+    <main id="lockScreen" class="lock-screen">
+      <div class="lock-container">
+        <div class="lock-banner" dir="ltr">
+          <span class="lock-banner-text">New Year</span>
+          <img
+            src="/src/assets/images/plush_teddy_bear_1798572754737.jpg"
+            alt="Teddy bear"
+            class="lock-banner-bear"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <h1 class="lock-script" dir="ltr">Happy New Year</h1>
+        <p class="lock-years" dir="ltr">2022 <span>—</span> 2027</p>
+        <p class="lock-label" dir="ltr">TYPE THE PASSWORD TO OPEN IT</p>
+
+        <form id="lockForm" class="lock-form" autocomplete="off">
+          <input
+            id="passwordInput"
+            type="password"
+            inputmode="numeric"
+            class="lock-input"
+            placeholder="password"
+            dir="ltr"
+            aria-label="password"
+          />
+          <button type="submit" class="lock-btn" dir="ltr">open</button>
+        </form>
+
+        <div class="lock-tree-wrap" aria-hidden="true">
+          <img
+            src="/src/assets/images/hero_christmas_tree_1798572753999.jpg"
+            alt=""
+            class="lock-tree-img"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================================================
+         MAIN GIFT PAGE — LUXURY BURGUNDY VELVET
+    ========================================================== -->
+    <div id="giftPage" class="gift-page" hidden>
+      <!-- Ambient candlelight top glow -->
+      <div class="velvet-glow" aria-hidden="true"></div>
+
+      <!-- 1. Letter Card with Red Velvet Bow & Gold Double Frame -->
+      <section class="letter-section reveal">
+        <div class="letter-card">
+          <div class="letter-bow" aria-hidden="true">
+            <svg viewBox="0 0 120 68" width="98" height="56">
+              <defs>
+                <linearGradient id="bowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#a82235" />
+                  <stop offset="55%" stop-color="#690e1c" />
+                  <stop offset="100%" stop-color="#3c050d" />
+                </linearGradient>
+              </defs>
+              <path d="M56,28 C44,44 30,56 17,64 L32,62 L42,66 C48,53 54,42 60,31 Z" fill="url(#bowGrad)" />
+              <path d="M64,28 C76,44 90,56 103,64 L88,62 L78,66 C72,53 66,42 60,31 Z" fill="url(#bowGrad)" />
+              <path d="M58,24 C39,4 9,10 12,27 C14,42 40,38 58,29 Z" fill="url(#bowGrad)" stroke="rgba(255,215,215,0.22)" stroke-width="0.9" />
+              <path d="M62,24 C81,4 111,10 108,27 C106,42 80,38 62,29 Z" fill="url(#bowGrad)" stroke="rgba(255,215,215,0.22)" stroke-width="0.9" />
+              <rect x="52" y="18" width="16" height="15" rx="4.5" fill="#7c1222" stroke="rgba(255,220,220,0.28)" stroke-width="0.9" />
+            </svg>
+          </div>
+
+          <div class="letter-frame-outer">
+            <div class="letter-frame-inner">
+              <!-- Delicate gold corner ornaments -->
+              <svg class="corner-orn tl" viewBox="0 0 28 28" aria-hidden="true">
+                <path d="M2,26 L2,8 C2,4 4,2 8,2 L26,2" fill="none" stroke="currentColor" stroke-width="1.1" />
+                <circle cx="8" cy="8" r="1.8" fill="currentColor" />
+              </svg>
+              <svg class="corner-orn tr" viewBox="0 0 28 28" aria-hidden="true">
+                <path d="M2,26 L2,8 C2,4 4,2 8,2 L26,2" fill="none" stroke="currentColor" stroke-width="1.1" />
+                <circle cx="8" cy="8" r="1.8" fill="currentColor" />
+              </svg>
+              <svg class="corner-orn bl" viewBox="0 0 28 28" aria-hidden="true">
+                <path d="M2,26 L2,8 C2,4 4,2 8,2 L26,2" fill="none" stroke="currentColor" stroke-width="1.1" />
+                <circle cx="8" cy="8" r="1.8" fill="currentColor" />
+              </svg>
+              <svg class="corner-orn br" viewBox="0 0 28 28" aria-hidden="true">
+                <path d="M2,26 L2,8 C2,4 4,2 8,2 L26,2" fill="none" stroke="currentColor" stroke-width="1.1" />
+                <circle cx="8" cy="8" r="1.8" fill="currentColor" />
+              </svg>
+
+              <p class="letter-kicker" dir="ltr">Happy New Year</p>
+              <h2 class="letter-title" id="letterTitle">كل سنة وإنتِ أغلى وأهم وأقرب حد ليا ♥️🥹</h2>
+
+              <div class="letter-rule" aria-hidden="true">
+                <span></span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <span></span>
+              </div>
+
+              <div class="letter-text" id="letterText"></div>
+
+              <p class="letter-sign" id="letterSign">جنى ♥ مريم</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Minimal Spinning Vinyl Record -->
+      <section class="record-section reveal">
+        <h2 class="script-heading" dir="ltr">Play</h2>
+        <button
+          type="button"
+          id="recordBtn"
+          class="vinyl-record"
+          aria-label="Play music"
+          aria-pressed="false"
+        >
+          <span class="vinyl-grooves" aria-hidden="true"></span>
+          <span class="vinyl-shine" aria-hidden="true"></span>
+          <span class="vinyl-label">
+            <span class="vinyl-for" dir="ltr" id="recordLabel">For Maryam</span>
+            <span class="vinyl-icon" id="recordIcon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="7 4 20 12 7 20 7 4"></polygon>
+              </svg>
+            </span>
+          </span>
+        </button>
+        <p class="micro-caption" dir="ltr" id="recordCaption">TAP THE RECORD TO PLAY</p>
+      </section>
+
+      <!-- 3. Editorial 2022 — 2027 Chapter Milestone -->
+      <section class="era-section reveal" aria-label="2022 to 2027">
+        <p class="era-caption era-caption-top">ومع بعض لآخر العمر</p>
+
+        <div class="era-line-row" dir="ltr">
+          <span class="era-year tabular">2022</span>
+          <span class="era-track" aria-hidden="true"></span>
+          <span class="era-heart" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </span>
+          <span class="era-track" aria-hidden="true"></span>
+          <span class="era-year tabular">2027</span>
+        </div>
+
+        <div class="era-counter" dir="ltr">
+          <div class="era-unit">
+            <span class="era-num tabular" id="cDays">0</span>
+            <span class="era-lbl">DAYS</span>
+          </div>
+          <span class="era-sep" aria-hidden="true">·</span>
+          <div class="era-unit">
+            <span class="era-num tabular" id="cHours">00</span>
+            <span class="era-lbl">HOURS</span>
+          </div>
+          <span class="era-sep" aria-hidden="true">·</span>
+          <div class="era-unit">
+            <span class="era-num tabular" id="cMins">00</span>
+            <span class="era-lbl">MINS</span>
+          </div>
+          <span class="era-sep" aria-hidden="true">·</span>
+          <div class="era-unit">
+            <span class="era-num tabular" id="cSecs">00</span>
+            <span class="era-lbl">SECS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Vertical Stacked Polka-Dot Photo Gallery (All 10 Real Photos) -->
+      <section class="gallery-section" id="gallerySection" aria-label="Our memories"></section>
+
+      <!-- 5. Secret Message Tartan Gift Box -->
+      <section class="secret-section reveal">
+        <h2 class="script-heading" dir="ltr">My secret message</h2>
+
+        <div id="giftBoxWrap" class="gift-box-wrap">
+          <button type="button" id="giftBoxBtn" class="gift-box" aria-label="Open gift">
+            <div class="gift-lid">
+              <span class="gift-bow-left"></span>
+              <span class="gift-bow-right"></span>
+              <span class="gift-bow-knot"></span>
+              <span class="gift-ribbon-top"></span>
+            </div>
+            <div class="gift-base">
+              <span class="gift-ribbon-v"></span>
+              <span class="gift-ribbon-h"></span>
+            </div>
+          </button>
+          <p class="micro-caption" dir="ltr">TAP TO OPEN</p>
+        </div>
+
+        <div id="secretCard" class="secret-card" hidden>
+          <div class="secret-wax" aria-hidden="true">
+            <svg viewBox="0 0 60 60" width="46" height="46">
+              <defs>
+                <radialGradient id="sealHeart" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#b5283b" />
+                  <stop offset="65%" stop-color="#700f1e" />
+                  <stop offset="100%" stop-color="#3c050c" />
+                </radialGradient>
+              </defs>
+              <path
+                d="M30,52 C30,52 7,37 7,20 C7,12 14,6 22,6 C26.5,6 29,9 30,12 C31,9 33.5,6 38,6 C46,6 53,12 53,20 C53,37 30,52 30,52 Z"
+                fill="url(#sealHeart)"
+              />
+            </svg>
+          </div>
+          <p class="secret-text" id="secretText"></p>
+        </div>
+      </section>
+
+      <footer class="quiet-footer" dir="ltr">
+        <span>Always &amp; Forever</span>
+      </footer>
+
+      <!-- Discreet Edit Icon Only -->
+      <button
+        type="button"
+        id="editTrigger"
+        class="edit-fab"
+        aria-label="تعديل"
+        title="تعديل"
+      >
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 20h9"></path>
+          <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Lightbox with Previous / Next -->
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo">
+      <button type="button" id="lbClose" class="lb-btn lb-close" aria-label="Close">×</button>
+      <button type="button" id="lbPrev" class="lb-btn lb-prev" aria-label="Previous">‹</button>
+      <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" />
+      <button type="button" id="lbNext" class="lb-btn lb-next" aria-label="Next">›</button>
+      <p id="lbCaption" class="lb-caption"></p>
+    </div>
+
+    <!-- Discreet Personalize Modal -->
+    <div id="editModal" class="edit-backdrop" hidden>
+      <div class="edit-panel" role="dialog" aria-modal="true" aria-label="تعديل">
+        <div class="edit-head">
+          <h2>تعديل البيانات</h2>
+          <button type="button" id="closeEdit" class="edit-close" aria-label="Close">×</button>
+        </div>
+        <form id="editForm" class="edit-form">
+          <div class="edit-row">
+            <label>الاسم (إنجليزي للغلاف)
+              <input id="inName" type="text" dir="ltr" />
+            </label>
+            <label>كلمة السر
+              <input id="inPass" type="text" dir="ltr" />
+            </label>
+          </div>
+
+          <label>بداية صداقتكم
+            <input id="inStartDate" type="date" dir="ltr" />
+          </label>
+
+          <label>عنوان الرسالة
+            <input id="inLetterTitle" type="text" />
+          </label>
+
+          <label>الرسالة
+            <textarea id="inLetter" rows="6"></textarea>
+          </label>
+
+          <label>الرسالة السرية
+            <textarea id="inSecret" rows="3"></textarea>
+          </label>
+
+          <div class="edit-section">
+            <div class="edit-section-top">
+              <span>الصور</span>
+              <label class="edit-upload-btn">
+                + صورة
+                <input id="inPhotos" type="file" accept="image/*" multiple hidden />
+              </label>
+            </div>
+            <div id="editPhotosList" class="edit-list"></div>
+          </div>
+
+          <div class="edit-section">
+            <div class="edit-section-top">
+              <span>الأغنية (MP3)</span>
+              <div class="edit-audio-btns">
+                <label class="edit-upload-btn">
+                  اختيار ملف
+                  <input id="inAudio" type="file" accept="audio/*" hidden />
+                </label>
+                <button type="button" id="clearAudio" class="edit-link">افتراضي</button>
+              </div>
+            </div>
+            <p id="audioNameHint" class="edit-hint"></p>
+          </div>
+
+          <div class="edit-actions">
+            <button type="submit" class="edit-save">حفظ</button>
+            <button type="button" id="resetDefault" class="edit-reset">استرجاع</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <audio id="customAudio" src="/assets/audio/our_song.mp3" loop preload="auto"></audio>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
